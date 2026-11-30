@@ -1,5 +1,5 @@
 ---
-title: 'Core update de Google de noviembre 2026: cómo saber si ha afectado a tu web'
+title: 'Core update de Google de noviembre 2026: ¿ha afectado a tu web?'
 description: 'Google terminó el 24 de noviembre su core update. Qué fechas comparar en Search Console, cómo leer los datos con el Black Friday de por medio y qué hacer.'
 pubDate: 2026-11-30T07:30:00+01:00
 category: 'SEO'
