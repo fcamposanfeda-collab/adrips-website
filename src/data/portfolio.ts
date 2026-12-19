@@ -47,10 +47,10 @@ export const portfolioItems: PortfolioItem[] = [
     status: 'live',
     tone: 'sage',
     featured: true,
-    domain: 'caromvintage.com',
+    domain: 'carom-vintage.vercel.app',
     image: '/images/proyectos/carom-vintage.webp',
     tags: ['Diseño y desarrollo', 'Catálogo', 'Moda'],
-    links: [{ label: 'Ver web', href: 'https://www.caromvintage.com/', type: 'web' }],
+    links: [{ label: 'Ver web', href: 'https://carom-vintage.vercel.app/', type: 'web' }],
   },
   {
     id: 'los-collados',
