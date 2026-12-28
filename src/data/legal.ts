@@ -2,7 +2,7 @@
  * Datos legales del titular del sitio (LSSI / RGPD).
  */
 export const legal = {
-  lastUpdated: 'noviembre 2026',
+  lastUpdated: 'diciembre 2026',
 
   /** Identificación del responsable (LSSI / RGPD) */
   /** Titular persona física (profesional autónoma) */
@@ -34,15 +34,5 @@ export const legal = {
     name: 'Web3Forms',
     url: 'https://web3forms.com',
     privacyUrl: 'https://web3forms.com/privacy',
-  },
-
-  /**
-   * Analítica — solo se activa si el visitante acepta cookies
-   * y configuras el ID de medición en el sitio.
-   */
-  analytics: {
-    provider: 'Google Analytics 4',
-    measurementId: '[COMPLETAR: G-XXXXXXXXXX — dejar vacío si no usas Analytics]',
-    privacyUrl: 'https://policies.google.com/privacy',
   },
 } as const;

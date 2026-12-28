@@ -55,4 +55,4 @@ npm run preview
 
 - [ ] Dominio y email corporativo
 - [ ] Capturas reales en portfolio
-- [ ] Google Analytics (tras consentimiento cookies)
+- [ ] Analítica con Umami (sin cookies) y mencionarla en las políticas de cookies y privacidad

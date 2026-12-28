@@ -49,11 +49,7 @@ const meta = getPageMeta('/politica-de-privacidad');
       </li>
       <li>
         <strong>Datos técnicos:</strong> dirección IP, tipo de navegador, dispositivo, idioma y páginas
-        visitadas, cuando uses el sitio o aceptes cookies analíticas.
-      </li>
-      <li>
-        <strong>Preferencias de cookies:</strong> si has aceptado o rechazado cookies no esenciales (se
-        guarda en tu navegador).
+        visitadas, que el servidor puede registrar cuando usas el sitio.
       </li>
     </ul>
     <p>
@@ -86,16 +82,6 @@ const meta = getPageMeta('/politica-de-privacidad');
           <td>Datos técnicos, logs del servidor</td>
           <td>Interés legítimo (art. 6.1.f RGPD)</td>
         </tr>
-        <tr>
-          <td>Analizar el uso del sitio (solo si aceptas cookies)</td>
-          <td>Datos de navegación anonimizados o seudonimizados</td>
-          <td>Consentimiento (art. 6.1.a RGPD)</td>
-        </tr>
-        <tr>
-          <td>Recordar tu elección sobre cookies</td>
-          <td>Preferencia de consentimiento</td>
-          <td>Interés legítimo / consentimiento según el tipo de cookie</td>
-        </tr>
       </tbody>
     </table>
 
@@ -105,10 +91,6 @@ const meta = getPageMeta('/politica-de-privacidad');
         <strong>Formulario de contacto:</strong> los datos se conservan el tiempo necesario para atender
         tu solicitud y, si se inicia una relación comercial, durante su vigencia y los plazos legales de
         prescripción (habitualmente hasta 5 años desde la última interacción).
-      </li>
-      <li>
-        <strong>Cookies y analítica:</strong> según los plazos indicados en la
-        <a href="/politica-de-cookies">política de cookies</a>.
       </li>
       <li>
         <strong>Logs del servidor:</strong> normalmente entre 12 y 24 meses, salvo obligación legal distinta.
@@ -130,26 +112,16 @@ const meta = getPageMeta('/politica-de-privacidad');
           Política de privacidad
         </a>
       </li>
-      {legal.analytics.measurementId.startsWith('[COMPLETAR') ? (
-        <li>
-          <strong>{legal.analytics.provider}</strong> — solo si lo configuras y el visitante acepta
-          cookies analíticas.
-        </li>
-      ) : (
-        <li>
-          <strong>{legal.analytics.provider}</strong> (ID: {legal.analytics.measurementId}) — solo si
-          aceptas cookies analíticas.
-          <a href={legal.analytics.privacyUrl} rel="noopener noreferrer" target="_blank">
-            Política de privacidad de Google
-          </a>
-        </li>
-      )}
     </ul>
+    <p>
+      Esta web no usa cookies de analítica ni de publicidad. Más detalles en la
+      <a href="/politica-de-cookies">política de cookies</a>.
+    </p>
     <p>No vendemos ni cedemos tus datos a terceros con fines comerciales.</p>
 
     <h2>6. Transferencias internacionales</h2>
     <p>
-      Algunos proveedores (p. ej. {legal.formProvider.name}, {legal.hosting.name} o Google) pueden
+      Algunos proveedores (p. ej. {legal.formProvider.name} o {legal.hosting.name}) pueden
       tratar datos fuera del Espacio Económico Europeo. En esos casos, el proveedor debe ofrecer
       garantías adecuadas (cláusulas contractuales tipo, decisiones de adecuación u otras medidas del
       RGPD).
