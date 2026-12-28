@@ -44,7 +44,7 @@ const serviceSchema = {
 };
 ---
 
-<BaseLayout title={page.metaTitle} description={page.metaDescription}>
+<BaseLayout title={page.metaTitle} description={page.metaDescription} bookIntro>
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(serviceSchema)} />
 
   <nav class="crumbs container" aria-label="Migas de pan">
