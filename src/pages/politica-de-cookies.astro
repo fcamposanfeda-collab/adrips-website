@@ -32,26 +32,13 @@ const meta = getPageMeta('/politica-de-cookies');
 
     <h2>3. Qué guarda esta web en tu navegador</h2>
     <p>Solo un dato técnico, que no te identifica ni se envía a nadie:</p>
-    <table>
-      <thead>
-        <tr>
-          <th>Nombre</th>
-          <th>Tipo</th>
-          <th>Finalidad</th>
-          <th>Duración</th>
-          <th>Proveedor</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><code>adrips-libro-abierto</code></td>
-          <td>Técnica (sessionStorage)</td>
-          <td>Recordar que ya has pasado la portada para no repetirla en cada página</td>
-          <td>Hasta que cierras la pestaña</td>
-          <td>{brand.name} (primera parte)</td>
-        </tr>
-      </tbody>
-    </table>
+    <ul>
+      <li><strong>Nombre:</strong> <code>adrips-libro-abierto</code></li>
+      <li><strong>Tipo:</strong> técnico, en el almacenamiento de sesión del navegador (sessionStorage).</li>
+      <li><strong>Finalidad:</strong> recordar que ya has pasado la portada para no repetirla en cada página.</li>
+      <li><strong>Duración:</strong> hasta que cierras la pestaña.</li>
+      <li><strong>Proveedor:</strong> {brand.name} (primera parte).</li>
+    </ul>
     <p>
       El proveedor de alojamiento, {legal.hosting.name}, podría usar además cookies técnicas de seguridad o de
       reparto de carga, necesarias para servir la web.
